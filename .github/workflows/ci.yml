@@ -24,8 +24,7 @@ jobs:
         include:
           - os: windows-latest
             python-version: "3.13"
-                 - os: macos-15-intel
-
+          - os: macos-15-intel
             python-version: "3.13"
     steps:
       - uses: actions/checkout@v4
@@ -46,8 +45,7 @@ jobs:
         run: pytest -q
 
       - name: The tool must run with no third-party dependencies
-        # A shell-independent script: heredocs are bash syntax, and windows-latest
-        # defaults to PowerShell.
+        # A shell-independent script: heredocs are bash syntax, and Windows defaults to its native shell.
         run: python scripts/check_zero_deps.py
 
   package:
