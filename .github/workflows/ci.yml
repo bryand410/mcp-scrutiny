@@ -24,7 +24,7 @@ jobs:
         include:
           - os: windows-latest
             python-version: "3.13"
-          - os: macos-latest
+          - os: macos-14
             python-version: "3.13"
     steps:
       - uses: actions/checkout@v4
