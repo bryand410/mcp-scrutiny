@@ -13,8 +13,9 @@ permissions:
 
 jobs:
   test:
-    name: test (python ${{ matrix.python-version }})
+    name: test (${{ matrix.os }}, python ${{ matrix.python-version }})
     runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
     strategy:
       fail-fast: false
       matrix:
